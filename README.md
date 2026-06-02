@@ -34,3 +34,8 @@ If you'd rather run an abliterated model yourself:
 - https://littleusedbox.com/models/glm-5.3-abliterated
 - https://littleusedbox.com/abliterated-ai
 - https://littleusedbox.com/uncensored-ai-api
+
+
+---
+
+*Last reviewed: 2026 — see [littleusedbox.com](https://littleusedbox.com) for live pricing.*
